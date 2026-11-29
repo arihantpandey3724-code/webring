@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T18:43:34.152Z",
+  "updatedAt": "2026-11-29T00:04:04.240Z",
   "leaderboard": [
     {
       "name": "ABHIJEET MISHRA",
@@ -11,18 +11,18 @@
       "name": "Ritesh Ritu Raj",
       "github": "riteshrituraj928-pixel",
       "portfolio": "",
-      "count": 20
-    },
-    {
-      "name": "Sayan Nandi",
-      "github": "SayanNnd",
-      "portfolio": "https://sayannnd.github.io/About-Me/",
-      "count": 7
+      "count": 18
     },
     {
       "name": "TaHooR",
       "github": "TaH00R",
       "portfolio": "https://tah00r.github.io/portfolio/",
+      "count": 6
+    },
+    {
+      "name": "Sayan Nandi",
+      "github": "SayanNnd",
+      "portfolio": "https://sayannnd.github.io/About-Me/",
       "count": 6
     },
     {
@@ -50,14 +50,14 @@
       "count": 2
     },
     {
-      "name": "Arush Pareek",
-      "github": "Arushpareek1",
-      "portfolio": "",
-      "count": 2
-    },
-    {
       "name": "Pratham Gupta",
       "github": "Pratham-gupta610",
+      "portfolio": "",
+      "count": 1
+    },
+    {
+      "name": "Arush Pareek",
+      "github": "Arushpareek1",
       "portfolio": "",
       "count": 1
     }
