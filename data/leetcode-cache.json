@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T22:44:22.357Z",
+  "updatedAt": "2026-11-30T03:45:17.886Z",
   "leaderboard": [
     {
       "name": "ABHIJEET MISHRA",
@@ -23,13 +23,7 @@
       "name": "Sayan Nandi",
       "github": "SayanNnd",
       "portfolio": "https://sayannnd.github.io/About-Me/",
-      "count": 7
-    },
-    {
-      "name": "Ansik Singh Tomar",
-      "github": "aanshik-dev",
-      "portfolio": "https://aanshik-dev.vercel.app/",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Robin Nair",
@@ -38,32 +32,20 @@
       "count": 5
     },
     {
-      "name": "Saksham Gupta",
-      "github": "AccidentalGenius08",
-      "portfolio": "",
+      "name": "Ansik Singh Tomar",
+      "github": "aanshik-dev",
+      "portfolio": "https://aanshik-dev.vercel.app/",
       "count": 4
     },
     {
       "name": "Tanishq Mehta",
       "github": "Tanishq-Mehta-1",
       "portfolio": "",
-      "count": 2
-    },
-    {
-      "name": "Pratham Gupta",
-      "github": "Pratham-gupta610",
-      "portfolio": "",
       "count": 1
     },
     {
       "name": "Avi Jindal",
       "github": "jindalavi97-sudo",
-      "portfolio": "",
-      "count": 1
-    },
-    {
-      "name": "Arush Pareek",
-      "github": "Arushpareek1",
       "portfolio": "",
       "count": 1
     }
