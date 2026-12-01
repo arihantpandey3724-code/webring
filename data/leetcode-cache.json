@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T14:34:17.286Z",
+  "updatedAt": "2026-12-01T04:59:24.412Z",
   "leaderboard": [
     {
       "name": "ABHIJEET MISHRA",
@@ -23,12 +23,6 @@
       "name": "Sayan Nandi",
       "github": "SayanNnd",
       "portfolio": "https://sayannnd.github.io/About-Me/",
-      "count": 6
-    },
-    {
-      "name": "Robin Nair",
-      "github": "Robinnair",
-      "portfolio": "https://github.com/Robinnair",
       "count": 5
     },
     {
@@ -38,16 +32,22 @@
       "count": 4
     },
     {
+      "name": "Tanishq Mehta",
+      "github": "Tanishq-Mehta-1",
+      "portfolio": "",
+      "count": 4
+    },
+    {
       "name": "Avi Jindal",
       "github": "jindalavi97-sudo",
       "portfolio": "",
       "count": 2
     },
     {
-      "name": "Tanishq Mehta",
-      "github": "Tanishq-Mehta-1",
-      "portfolio": "",
-      "count": 1
+      "name": "Robin Nair",
+      "github": "Robinnair",
+      "portfolio": "https://github.com/Robinnair",
+      "count": 2
     }
   ]
 }
