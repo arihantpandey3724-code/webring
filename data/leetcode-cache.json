@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:59:24.412Z",
+  "updatedAt": "2026-12-01T23:40:35.350Z",
   "leaderboard": [
     {
       "name": "ABHIJEET MISHRA",
@@ -17,7 +17,7 @@
       "name": "TaHooR",
       "github": "TaH00R",
       "portfolio": "https://tah00r.github.io/portfolio/",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Sayan Nandi",
@@ -41,13 +41,19 @@
       "name": "Avi Jindal",
       "github": "jindalavi97-sudo",
       "portfolio": "",
-      "count": 2
+      "count": 3
     },
     {
       "name": "Robin Nair",
       "github": "Robinnair",
       "portfolio": "https://github.com/Robinnair",
       "count": 2
+    },
+    {
+      "name": "Harsh Brijesh Dubey",
+      "github": "Hxrshthetic",
+      "portfolio": "https://www.github.com/Hxrshthetic",
+      "count": 1
     }
   ]
 }
