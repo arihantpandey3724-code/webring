@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:54:49.244Z",
+  "updatedAt": "2026-12-04T10:05:01.664Z",
   "leaderboard": [
     {
       "name": "ABHIJEET MISHRA",
@@ -20,22 +20,22 @@
       "count": 8
     },
     {
+      "name": "Ansik Singh Tomar",
+      "github": "aanshik-dev",
+      "portfolio": "https://aanshik-dev.vercel.app/",
+      "count": 7
+    },
+    {
       "name": "TaHooR",
       "github": "TaH00R",
       "portfolio": "https://tah00r.github.io/portfolio/",
-      "count": 7
+      "count": 6
     },
     {
       "name": "Avi Jindal",
       "github": "jindalavi97-sudo",
       "portfolio": "",
       "count": 5
-    },
-    {
-      "name": "Ansik Singh Tomar",
-      "github": "aanshik-dev",
-      "portfolio": "https://aanshik-dev.vercel.app/",
-      "count": 4
     },
     {
       "name": "Harsh Brijesh Dubey",
@@ -47,7 +47,7 @@
       "name": "Sayan Nandi",
       "github": "SayanNnd",
       "portfolio": "https://sayannnd.github.io/About-Me/",
-      "count": 3
+      "count": 2
     }
   ]
 }
