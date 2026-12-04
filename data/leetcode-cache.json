@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:05:01.664Z",
+  "updatedAt": "2026-12-04T18:59:34.759Z",
   "leaderboard": [
     {
       "name": "ABHIJEET MISHRA",
@@ -17,7 +17,13 @@
       "name": "Tanishq Mehta",
       "github": "Tanishq-Mehta-1",
       "portfolio": "",
-      "count": 8
+      "count": 13
+    },
+    {
+      "name": "TaHooR",
+      "github": "TaH00R",
+      "portfolio": "https://tah00r.github.io/portfolio/",
+      "count": 7
     },
     {
       "name": "Ansik Singh Tomar",
@@ -26,22 +32,16 @@
       "count": 7
     },
     {
-      "name": "TaHooR",
-      "github": "TaH00R",
-      "portfolio": "https://tah00r.github.io/portfolio/",
-      "count": 6
-    },
-    {
       "name": "Avi Jindal",
       "github": "jindalavi97-sudo",
       "portfolio": "",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Harsh Brijesh Dubey",
       "github": "Hxrshthetic",
       "portfolio": "https://www.github.com/Hxrshthetic",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Sayan Nandi",
