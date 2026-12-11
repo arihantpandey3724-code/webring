@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:04:50.972Z",
+  "updatedAt": "2026-12-11T10:09:00.579Z",
   "leaderboard": [
     {
       "name": "ABHIJEET MISHRA",
@@ -11,37 +11,37 @@
       "name": "Ritesh Ritu Raj",
       "github": "riteshrituraj928-pixel",
       "portfolio": "",
-      "count": 16
+      "count": 15
     },
     {
       "name": "TaHooR",
       "github": "TaH00R",
       "portfolio": "https://tah00r.github.io/portfolio/",
-      "count": 14
+      "count": 13
     },
     {
       "name": "Tanishq Mehta",
       "github": "Tanishq-Mehta-1",
       "portfolio": "",
-      "count": 12
-    },
-    {
-      "name": "Ansik Singh Tomar",
-      "github": "aanshik-dev",
-      "portfolio": "https://aanshik-dev.vercel.app/",
-      "count": 8
+      "count": 7
     },
     {
       "name": "Harsh Brijesh Dubey",
       "github": "Hxrshthetic",
       "portfolio": "https://www.github.com/Hxrshthetic",
-      "count": 7
+      "count": 6
     },
     {
-      "name": "Avi Jindal",
-      "github": "jindalavi97-sudo",
+      "name": "Ansik Singh Tomar",
+      "github": "aanshik-dev",
+      "portfolio": "https://aanshik-dev.vercel.app/",
+      "count": 5
+    },
+    {
+      "name": "Reyansh Saxena",
+      "github": "RS-2309",
       "portfolio": "",
-      "count": 1
+      "count": 2
     }
   ]
 }
