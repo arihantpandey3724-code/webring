@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:36:28.436Z",
+  "updatedAt": "2026-12-13T07:43:58.319Z",
   "leaderboard": [
     {
       "name": "ABHIJEET MISHRA",
@@ -11,7 +11,7 @@
       "name": "Ritesh Ritu Raj",
       "github": "riteshrituraj928-pixel",
       "portfolio": "",
-      "count": 16
+      "count": 18
     },
     {
       "name": "Pratyush Prakash",
@@ -23,7 +23,7 @@
       "name": "Ansik Singh Tomar",
       "github": "aanshik-dev",
       "portfolio": "https://aanshik-dev.vercel.app/",
-      "count": 10
+      "count": 12
     },
     {
       "name": "Harsh Brijesh Dubey",
@@ -36,12 +36,6 @@
       "github": "TaH00R",
       "portfolio": "https://tah00r.github.io/portfolio/",
       "count": 6
-    },
-    {
-      "name": "Tanishq Mehta",
-      "github": "Tanishq-Mehta-1",
-      "portfolio": "",
-      "count": 3
     },
     {
       "name": "Reyansh Saxena",
