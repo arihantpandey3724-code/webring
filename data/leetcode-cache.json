@@ -1,4 +1,83 @@
 {
-  "updatedAt": "2026-12-16T22:26:12.849Z",
-  "leaderboard": []
+  "updatedAt": "2026-12-17T02:40:23.086Z",
+  "leaderboard": [
+    {
+      "name": "Ansik Singh Tomar",
+      "github": "aanshik-dev",
+      "portfolio": "https://aanshik-dev.vercel.app/",
+      "count": 20
+    },
+    {
+      "name": "ABHIJEET MISHRA",
+      "github": "amabhijeet",
+      "portfolio": "",
+      "count": 19
+    },
+    {
+      "name": "Pratyush Prakash",
+      "github": "Gen-Pratyush",
+      "portfolio": "",
+      "count": 12
+    },
+    {
+      "name": "Harsh Brijesh Dubey",
+      "github": "Hxrshthetic",
+      "portfolio": "https://www.github.com/Hxrshthetic",
+      "count": 7
+    },
+    {
+      "name": "TaHooR",
+      "github": "TaH00R",
+      "portfolio": "https://tah00r.github.io/portfolio/",
+      "count": 6
+    },
+    {
+      "name": "Ritesh Ritu Raj",
+      "github": "riteshrituraj928-pixel",
+      "portfolio": "",
+      "count": 6
+    },
+    {
+      "name": "Reyansh Saxena",
+      "github": "RS-2309",
+      "portfolio": "",
+      "count": 5
+    },
+    {
+      "name": "Nishchay Joshi",
+      "github": "nishchay-joshi",
+      "portfolio": "https://nishchay-joshi-portfolio.vercel.app",
+      "count": 4
+    },
+    {
+      "name": "Lucky Kumari",
+      "github": "lucky-carat",
+      "portfolio": "",
+      "count": 3
+    },
+    {
+      "name": "Manoj Gurjar",
+      "github": "Manojgurjar99",
+      "portfolio": "",
+      "count": 2
+    },
+    {
+      "name": "Avi Jindal",
+      "github": "jindalavi97-sudo",
+      "portfolio": "",
+      "count": 1
+    },
+    {
+      "name": "Ayush Agrawal",
+      "github": "FN1ORM",
+      "portfolio": "",
+      "count": 1
+    },
+    {
+      "name": "Sayan Nandi",
+      "github": "SayanNnd",
+      "portfolio": "https://sayannnd.github.io/About-Me/",
+      "count": 1
+    }
+  ]
 }
