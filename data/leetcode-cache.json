@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:40:23.086Z",
+  "updatedAt": "2026-12-17T08:53:58.424Z",
   "leaderboard": [
     {
       "name": "Ansik Singh Tomar",
@@ -20,16 +20,22 @@
       "count": 12
     },
     {
-      "name": "Harsh Brijesh Dubey",
-      "github": "Hxrshthetic",
-      "portfolio": "https://www.github.com/Hxrshthetic",
-      "count": 7
+      "name": "Nishchay Joshi",
+      "github": "nishchay-joshi",
+      "portfolio": "https://nishchay-joshi-portfolio.vercel.app",
+      "count": 8
     },
     {
       "name": "TaHooR",
       "github": "TaH00R",
       "portfolio": "https://tah00r.github.io/portfolio/",
-      "count": 6
+      "count": 7
+    },
+    {
+      "name": "Harsh Brijesh Dubey",
+      "github": "Hxrshthetic",
+      "portfolio": "https://www.github.com/Hxrshthetic",
+      "count": 7
     },
     {
       "name": "Ritesh Ritu Raj",
@@ -42,12 +48,6 @@
       "github": "RS-2309",
       "portfolio": "",
       "count": 5
-    },
-    {
-      "name": "Nishchay Joshi",
-      "github": "nishchay-joshi",
-      "portfolio": "https://nishchay-joshi-portfolio.vercel.app",
-      "count": 4
     },
     {
       "name": "Lucky Kumari",
