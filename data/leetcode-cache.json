@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:22:31.365Z",
+  "updatedAt": "2026-12-18T19:54:10.883Z",
   "leaderboard": [
     {
       "name": "Ansik Singh Tomar",
@@ -26,6 +26,12 @@
       "count": 8
     },
     {
+      "name": "Harsh Brijesh Dubey",
+      "github": "Hxrshthetic",
+      "portfolio": "https://www.github.com/Hxrshthetic",
+      "count": 8
+    },
+    {
       "name": "Ritesh Ritu Raj",
       "github": "riteshrituraj928-pixel",
       "portfolio": "",
@@ -38,12 +44,6 @@
       "count": 7
     },
     {
-      "name": "Harsh Brijesh Dubey",
-      "github": "Hxrshthetic",
-      "portfolio": "https://www.github.com/Hxrshthetic",
-      "count": 7
-    },
-    {
       "name": "Reyansh Saxena",
       "github": "RS-2309",
       "portfolio": "",
@@ -52,6 +52,12 @@
     {
       "name": "Lucky Kumari",
       "github": "lucky-carat",
+      "portfolio": "",
+      "count": 3
+    },
+    {
+      "name": "Ayush Agrawal",
+      "github": "FN1ORM",
       "portfolio": "",
       "count": 3
     },
@@ -68,15 +74,15 @@
       "count": 2
     },
     {
-      "name": "Ayush Agrawal",
-      "github": "FN1ORM",
-      "portfolio": "",
-      "count": 1
-    },
-    {
       "name": "Sayan Nandi",
       "github": "SayanNnd",
       "portfolio": "https://sayannnd.github.io/About-Me/",
+      "count": 1
+    },
+    {
+      "name": "Devesh Srivastava",
+      "github": "IntrovertSpecialist",
+      "portfolio": "https://github.com/IntrovertSpecialist",
       "count": 1
     }
   ]
