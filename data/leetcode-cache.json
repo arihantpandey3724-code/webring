@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:31:40.309Z",
+  "updatedAt": "2026-12-18T08:42:21.954Z",
   "leaderboard": [
     {
       "name": "Ansik Singh Tomar",
@@ -26,15 +26,15 @@
       "count": 8
     },
     {
-      "name": "Harsh Brijesh Dubey",
-      "github": "Hxrshthetic",
-      "portfolio": "https://www.github.com/Hxrshthetic",
-      "count": 7
-    },
-    {
       "name": "Ritesh Ritu Raj",
       "github": "riteshrituraj928-pixel",
       "portfolio": "",
+      "count": 8
+    },
+    {
+      "name": "Harsh Brijesh Dubey",
+      "github": "Hxrshthetic",
+      "portfolio": "https://www.github.com/Hxrshthetic",
       "count": 7
     },
     {
@@ -56,16 +56,16 @@
       "count": 3
     },
     {
-      "name": "Manoj Gurjar",
-      "github": "Manojgurjar99",
+      "name": "Avi Jindal",
+      "github": "jindalavi97-sudo",
       "portfolio": "",
       "count": 2
     },
     {
-      "name": "Avi Jindal",
-      "github": "jindalavi97-sudo",
+      "name": "Manoj Gurjar",
+      "github": "Manojgurjar99",
       "portfolio": "",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Ayush Agrawal",
