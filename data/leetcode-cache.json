@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:08:37.822Z",
+  "updatedAt": "2026-12-19T14:05:14.551Z",
   "leaderboard": [
     {
       "name": "Ansik Singh Tomar",
@@ -17,7 +17,13 @@
       "name": "Nishchay Joshi",
       "github": "nishchay-joshi",
       "portfolio": "https://nishchay-joshi-portfolio.vercel.app",
-      "count": 9
+      "count": 15
+    },
+    {
+      "name": "Ritesh Ritu Raj",
+      "github": "riteshrituraj928-pixel",
+      "portfolio": "",
+      "count": 8
     },
     {
       "name": "TaHooR",
@@ -32,10 +38,10 @@
       "count": 7
     },
     {
-      "name": "Ritesh Ritu Raj",
-      "github": "riteshrituraj928-pixel",
+      "name": "Avi Jindal",
+      "github": "jindalavi97-sudo",
       "portfolio": "",
-      "count": 7
+      "count": 4
     },
     {
       "name": "Lucky Kumari",
@@ -56,16 +62,16 @@
       "count": 3
     },
     {
-      "name": "Avi Jindal",
-      "github": "jindalavi97-sudo",
-      "portfolio": "",
-      "count": 2
-    },
-    {
       "name": "Manoj Gurjar",
       "github": "Manojgurjar99",
       "portfolio": "",
       "count": 2
+    },
+    {
+      "name": "Pratyush Prakash",
+      "github": "Gen-Pratyush",
+      "portfolio": "",
+      "count": 1
     },
     {
       "name": "Sayan Nandi",
