@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:16:54.241Z",
+  "updatedAt": "2026-12-19T02:19:06.720Z",
   "leaderboard": [
     {
       "name": "Ansik Singh Tomar",
@@ -20,34 +20,22 @@
       "count": 9
     },
     {
-      "name": "Pratyush Prakash",
-      "github": "Gen-Pratyush",
-      "portfolio": "",
-      "count": 8
-    },
-    {
       "name": "Harsh Brijesh Dubey",
       "github": "Hxrshthetic",
       "portfolio": "https://www.github.com/Hxrshthetic",
-      "count": 8
+      "count": 7
     },
     {
       "name": "Ritesh Ritu Raj",
       "github": "riteshrituraj928-pixel",
       "portfolio": "",
-      "count": 8
+      "count": 7
     },
     {
       "name": "TaHooR",
       "github": "TaH00R",
       "portfolio": "https://tah00r.github.io/portfolio/",
-      "count": 7
-    },
-    {
-      "name": "Reyansh Saxena",
-      "github": "RS-2309",
-      "portfolio": "",
-      "count": 4
+      "count": 6
     },
     {
       "name": "Lucky Kumari",
@@ -58,6 +46,12 @@
     {
       "name": "Ayush Agrawal",
       "github": "FN1ORM",
+      "portfolio": "",
+      "count": 3
+    },
+    {
+      "name": "Reyansh Saxena",
+      "github": "RS-2309",
       "portfolio": "",
       "count": 3
     },
