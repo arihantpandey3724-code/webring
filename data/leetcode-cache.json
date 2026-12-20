@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-20T04:31:24.601Z",
+  "updatedAt": "2026-12-20T10:22:03.289Z",
   "leaderboard": [
+    {
+      "name": "Nishchay Joshi",
+      "github": "nishchay-joshi",
+      "portfolio": "https://nishchay-joshi-portfolio.vercel.app",
+      "count": 20
+    },
     {
       "name": "Ansik Singh Tomar",
       "github": "aanshik-dev",
@@ -12,12 +18,6 @@
       "github": "amabhijeet",
       "portfolio": "",
       "count": 20
-    },
-    {
-      "name": "Nishchay Joshi",
-      "github": "nishchay-joshi",
-      "portfolio": "https://nishchay-joshi-portfolio.vercel.app",
-      "count": 16
     },
     {
       "name": "Ritesh Ritu Raj",
