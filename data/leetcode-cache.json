@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:23:48.272Z",
+  "updatedAt": "2026-12-21T23:44:07.698Z",
   "leaderboard": [
     {
       "name": "Nishchay Joshi",
@@ -26,15 +26,15 @@
       "count": 9
     },
     {
-      "name": "TaHooR",
-      "github": "TaH00R",
-      "portfolio": "https://tah00r.github.io/portfolio/",
-      "count": 7
-    },
-    {
       "name": "Harsh Brijesh Dubey",
       "github": "Hxrshthetic",
       "portfolio": "https://www.github.com/Hxrshthetic",
+      "count": 8
+    },
+    {
+      "name": "TaHooR",
+      "github": "TaH00R",
+      "portfolio": "https://tah00r.github.io/portfolio/",
       "count": 7
     },
     {
