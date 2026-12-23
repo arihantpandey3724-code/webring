@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:22:50.921Z",
+  "updatedAt": "2026-12-23T03:28:13.678Z",
   "leaderboard": [
     {
       "name": "Nishchay Joshi",
@@ -17,13 +17,13 @@
       "name": "Ansik Singh Tomar",
       "github": "aanshik-dev",
       "portfolio": "https://aanshik-dev.vercel.app/",
-      "count": 18
+      "count": 17
     },
     {
       "name": "Ritesh Ritu Raj",
       "github": "riteshrituraj928-pixel",
       "portfolio": "",
-      "count": 9
+      "count": 8
     },
     {
       "name": "TaHooR",
@@ -35,13 +35,13 @@
       "name": "Harsh Brijesh Dubey",
       "github": "Hxrshthetic",
       "portfolio": "https://www.github.com/Hxrshthetic",
-      "count": 7
+      "count": 6
     },
     {
       "name": "Manoj Gurjar",
       "github": "Manojgurjar99",
       "portfolio": "",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Avi Jindal",
@@ -56,14 +56,14 @@
       "count": 3
     },
     {
-      "name": "Ayush Agrawal",
-      "github": "FN1ORM",
-      "portfolio": "",
-      "count": 3
-    },
-    {
       "name": "Lucky Kumari",
       "github": "lucky-carat",
+      "portfolio": "",
+      "count": 2
+    },
+    {
+      "name": "Ayush Agrawal",
+      "github": "FN1ORM",
       "portfolio": "",
       "count": 2
     },
