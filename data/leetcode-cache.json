@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:36:44.683Z",
+  "updatedAt": "2026-12-23T22:10:02.821Z",
   "leaderboard": [
     {
       "name": "Nishchay Joshi",
@@ -8,16 +8,16 @@
       "count": 20
     },
     {
+      "name": "Ansik Singh Tomar",
+      "github": "aanshik-dev",
+      "portfolio": "https://aanshik-dev.vercel.app/",
+      "count": 19
+    },
+    {
       "name": "ABHIJEET MISHRA",
       "github": "amabhijeet",
       "portfolio": "",
       "count": 19
-    },
-    {
-      "name": "Ansik Singh Tomar",
-      "github": "aanshik-dev",
-      "portfolio": "https://aanshik-dev.vercel.app/",
-      "count": 18
     },
     {
       "name": "Ritesh Ritu Raj",
@@ -32,16 +32,22 @@
       "count": 7
     },
     {
+      "name": "Harsh Brijesh Dubey",
+      "github": "Hxrshthetic",
+      "portfolio": "https://www.github.com/Hxrshthetic",
+      "count": 7
+    },
+    {
       "name": "Manoj Gurjar",
       "github": "Manojgurjar99",
       "portfolio": "",
       "count": 7
     },
     {
-      "name": "Harsh Brijesh Dubey",
-      "github": "Hxrshthetic",
-      "portfolio": "https://www.github.com/Hxrshthetic",
-      "count": 6
+      "name": "Lucky Kumari",
+      "github": "lucky-carat",
+      "portfolio": "",
+      "count": 5
     },
     {
       "name": "Avi Jindal",
@@ -54,12 +60,6 @@
       "github": "Gen-Pratyush",
       "portfolio": "",
       "count": 3
-    },
-    {
-      "name": "Lucky Kumari",
-      "github": "lucky-carat",
-      "portfolio": "",
-      "count": 2
     },
     {
       "name": "Ayush Agrawal",
