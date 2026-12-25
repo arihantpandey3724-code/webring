@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:40:53.468Z",
+  "updatedAt": "2026-12-25T20:53:20.932Z",
   "leaderboard": [
     {
       "name": "Nishchay Joshi",
@@ -17,7 +17,7 @@
       "name": "Ansik Singh Tomar",
       "github": "aanshik-dev",
       "portfolio": "https://aanshik-dev.vercel.app/",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Manoj Gurjar",
@@ -47,7 +47,7 @@
       "name": "Harsh Brijesh Dubey",
       "github": "Hxrshthetic",
       "portfolio": "https://www.github.com/Hxrshthetic",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Avi Jindal",
@@ -66,6 +66,12 @@
       "github": "AarunyaKumar",
       "portfolio": "",
       "count": 2
+    },
+    {
+      "name": "Tanishq Mehta",
+      "github": "Tanishq-Mehta-1",
+      "portfolio": "",
+      "count": 1
     },
     {
       "name": "Rishit Saxena",
