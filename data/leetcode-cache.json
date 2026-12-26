@@ -1,23 +1,17 @@
 {
-  "updatedAt": "2026-12-25T20:53:20.932Z",
+  "updatedAt": "2026-12-26T00:45:58.786Z",
   "leaderboard": [
-    {
-      "name": "Nishchay Joshi",
-      "github": "nishchay-joshi",
-      "portfolio": "https://nishchay-joshi-portfolio.vercel.app",
-      "count": 20
-    },
     {
       "name": "ABHIJEET MISHRA",
       "github": "amabhijeet",
       "portfolio": "",
-      "count": 19
+      "count": 18
     },
     {
-      "name": "Ansik Singh Tomar",
-      "github": "aanshik-dev",
-      "portfolio": "https://aanshik-dev.vercel.app/",
-      "count": 15
+      "name": "Nishchay Joshi",
+      "github": "nishchay-joshi",
+      "portfolio": "https://nishchay-joshi-portfolio.vercel.app",
+      "count": 13
     },
     {
       "name": "Manoj Gurjar",
@@ -26,16 +20,10 @@
       "count": 13
     },
     {
-      "name": "Ritesh Ritu Raj",
-      "github": "riteshrituraj928-pixel",
-      "portfolio": "",
-      "count": 9
-    },
-    {
-      "name": "TaHooR",
-      "github": "TaH00R",
-      "portfolio": "https://tah00r.github.io/portfolio/",
-      "count": 7
+      "name": "Ansik Singh Tomar",
+      "github": "aanshik-dev",
+      "portfolio": "https://aanshik-dev.vercel.app/",
+      "count": 10
     },
     {
       "name": "Lucky Kumari",
@@ -44,26 +32,32 @@
       "count": 7
     },
     {
+      "name": "TaHooR",
+      "github": "TaH00R",
+      "portfolio": "https://tah00r.github.io/portfolio/",
+      "count": 6
+    },
+    {
       "name": "Harsh Brijesh Dubey",
       "github": "Hxrshthetic",
       "portfolio": "https://www.github.com/Hxrshthetic",
-      "count": 7
+      "count": 6
+    },
+    {
+      "name": "Ritesh Ritu Raj",
+      "github": "riteshrituraj928-pixel",
+      "portfolio": "",
+      "count": 5
     },
     {
       "name": "Avi Jindal",
       "github": "jindalavi97-sudo",
       "portfolio": "",
-      "count": 5
+      "count": 3
     },
     {
       "name": "Pratyush Prakash",
       "github": "Gen-Pratyush",
-      "portfolio": "",
-      "count": 3
-    },
-    {
-      "name": "Aarunya Kumar",
-      "github": "AarunyaKumar",
       "portfolio": "",
       "count": 2
     },
@@ -88,6 +82,12 @@
     {
       "name": "Vivek Jaiswal",
       "github": "vivek-2486",
+      "portfolio": "",
+      "count": 1
+    },
+    {
+      "name": "Aarunya Kumar",
+      "github": "AarunyaKumar",
       "portfolio": "",
       "count": 1
     }
