@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T14:52:27.206Z",
+  "updatedAt": "2026-12-27T19:16:41.217Z",
   "leaderboard": [
     {
       "name": "ABHIJEET MISHRA",
       "github": "amabhijeet",
       "portfolio": "",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Nishchay Joshi",
@@ -32,15 +32,15 @@
       "count": 8
     },
     {
-      "name": "Lucky Kumari",
-      "github": "lucky-carat",
-      "portfolio": "",
-      "count": 7
-    },
-    {
       "name": "Harsh Brijesh Dubey",
       "github": "Hxrshthetic",
       "portfolio": "https://www.github.com/Hxrshthetic",
+      "count": 8
+    },
+    {
+      "name": "Lucky Kumari",
+      "github": "lucky-carat",
+      "portfolio": "",
       "count": 7
     },
     {
