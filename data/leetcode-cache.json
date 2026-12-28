@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T10:26:22.381Z",
+  "updatedAt": "2026-12-28T20:59:36.802Z",
   "leaderboard": [
     {
       "name": "ABHIJEET MISHRA",
       "github": "amabhijeet",
       "portfolio": "",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Nishchay Joshi",
@@ -29,7 +29,19 @@
       "name": "Ansik Singh Tomar",
       "github": "aanshik-dev",
       "portfolio": "https://aanshik-dev.vercel.app/",
-      "count": 8
+      "count": 9
+    },
+    {
+      "name": "Harsh Brijesh Dubey",
+      "github": "Hxrshthetic",
+      "portfolio": "https://www.github.com/Hxrshthetic",
+      "count": 7
+    },
+    {
+      "name": "Ritesh Ritu Raj",
+      "github": "riteshrituraj928-pixel",
+      "portfolio": "",
+      "count": 7
     },
     {
       "name": "Lucky Kumari",
@@ -38,28 +50,16 @@
       "count": 6
     },
     {
-      "name": "Harsh Brijesh Dubey",
-      "github": "Hxrshthetic",
-      "portfolio": "https://www.github.com/Hxrshthetic",
-      "count": 6
-    },
-    {
-      "name": "Ritesh Ritu Raj",
-      "github": "riteshrituraj928-pixel",
-      "portfolio": "",
-      "count": 6
-    },
-    {
       "name": "Avi Jindal",
       "github": "jindalavi97-sudo",
       "portfolio": "",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Abhay Gupta",
       "github": "abhaygupta-eng",
       "portfolio": "https://abhaygupta-eng/my-portfolio",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Pratyush Prakash",
@@ -74,15 +74,15 @@
       "count": 2
     },
     {
-      "name": "Rishit Saxena",
-      "github": "RishitSaxena55",
-      "portfolio": "",
-      "count": 1
-    },
-    {
       "name": "Sayan Nandi",
       "github": "SayanNnd",
       "portfolio": "https://sayannnd.github.io/About-Me/",
+      "count": 2
+    },
+    {
+      "name": "Rishit Saxena",
+      "github": "RishitSaxena55",
+      "portfolio": "",
       "count": 1
     }
   ]
