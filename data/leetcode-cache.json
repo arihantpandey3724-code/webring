@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:35:09.856Z",
+  "updatedAt": "2026-12-29T19:04:52.537Z",
   "leaderboard": [
     {
       "name": "Manoj Gurjar",
@@ -20,28 +20,28 @@
       "count": 9
     },
     {
+      "name": "Lucky Kumari",
+      "github": "lucky-carat",
+      "portfolio": "",
+      "count": 8
+    },
+    {
       "name": "Ansik Singh Tomar",
       "github": "aanshik-dev",
       "portfolio": "https://aanshik-dev.vercel.app/",
       "count": 8
     },
     {
+      "name": "Harsh Brijesh Dubey",
+      "github": "Hxrshthetic",
+      "portfolio": "https://www.github.com/Hxrshthetic",
+      "count": 7
+    },
+    {
       "name": "ABHIJEET MISHRA",
       "github": "amabhijeet",
       "portfolio": "",
       "count": 7
-    },
-    {
-      "name": "Lucky Kumari",
-      "github": "lucky-carat",
-      "portfolio": "",
-      "count": 6
-    },
-    {
-      "name": "Harsh Brijesh Dubey",
-      "github": "Hxrshthetic",
-      "portfolio": "https://www.github.com/Hxrshthetic",
-      "count": 6
     },
     {
       "name": "Ritesh Ritu Raj",
@@ -59,7 +59,7 @@
       "name": "Abhay Gupta",
       "github": "abhaygupta-eng",
       "portfolio": "https://abhaygupta-eng/my-portfolio",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Tanishq Mehta",
