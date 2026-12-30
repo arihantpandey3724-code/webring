@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:28:22.150Z",
+  "updatedAt": "2026-12-30T07:03:15.045Z",
   "leaderboard": [
     {
       "name": "TaHooR",
@@ -32,6 +32,12 @@
       "count": 6
     },
     {
+      "name": "Avi Jindal",
+      "github": "jindalavi97-sudo",
+      "portfolio": "",
+      "count": 6
+    },
+    {
       "name": "Ritesh Ritu Raj",
       "github": "riteshrituraj928-pixel",
       "portfolio": "",
@@ -40,12 +46,6 @@
     {
       "name": "Lucky Kumari",
       "github": "lucky-carat",
-      "portfolio": "",
-      "count": 5
-    },
-    {
-      "name": "Avi Jindal",
-      "github": "jindalavi97-sudo",
       "portfolio": "",
       "count": 5
     },
