@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:03:15.045Z",
+  "updatedAt": "2026-12-30T14:59:59.777Z",
   "leaderboard": [
     {
       "name": "TaHooR",
@@ -23,7 +23,7 @@
       "name": "Ansik Singh Tomar",
       "github": "aanshik-dev",
       "portfolio": "https://aanshik-dev.vercel.app/",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Harsh Brijesh Dubey",
@@ -44,6 +44,12 @@
       "count": 6
     },
     {
+      "name": "Abhay Gupta",
+      "github": "abhaygupta-eng",
+      "portfolio": "https://abhaygupta-eng/my-portfolio",
+      "count": 6
+    },
+    {
       "name": "Lucky Kumari",
       "github": "lucky-carat",
       "portfolio": "",
@@ -53,12 +59,6 @@
       "name": "ABHIJEET MISHRA",
       "github": "amabhijeet",
       "portfolio": "",
-      "count": 5
-    },
-    {
-      "name": "Abhay Gupta",
-      "github": "abhaygupta-eng",
-      "portfolio": "https://abhaygupta-eng/my-portfolio",
       "count": 5
     },
     {
