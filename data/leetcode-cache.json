@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:38:26.964Z",
+  "updatedAt": "2026-12-31T16:45:24.787Z",
   "leaderboard": [
     {
       "name": "TaHooR",
@@ -8,16 +8,16 @@
       "count": 10
     },
     {
+      "name": "Ansik Singh Tomar",
+      "github": "aanshik-dev",
+      "portfolio": "https://aanshik-dev.vercel.app/",
+      "count": 7
+    },
+    {
       "name": "Harsh Brijesh Dubey",
       "github": "Hxrshthetic",
       "portfolio": "https://www.github.com/Hxrshthetic",
       "count": 7
-    },
-    {
-      "name": "Ansik Singh Tomar",
-      "github": "aanshik-dev",
-      "portfolio": "https://aanshik-dev.vercel.app/",
-      "count": 6
     },
     {
       "name": "Abhay Gupta",
