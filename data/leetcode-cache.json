@@ -1,46 +1,22 @@
 {
-  "updatedAt": "2026-12-30T21:12:06.757Z",
+  "updatedAt": "2026-12-31T01:43:55.748Z",
   "leaderboard": [
     {
       "name": "TaHooR",
       "github": "TaH00R",
       "portfolio": "https://tah00r.github.io/portfolio/",
-      "count": 10
-    },
-    {
-      "name": "Manoj Gurjar",
-      "github": "Manojgurjar99",
-      "portfolio": "",
       "count": 9
-    },
-    {
-      "name": "Nishchay Joshi",
-      "github": "nishchay-joshi",
-      "portfolio": "https://nishchay-joshi-portfolio.vercel.app",
-      "count": 7
     },
     {
       "name": "Ansik Singh Tomar",
       "github": "aanshik-dev",
       "portfolio": "https://aanshik-dev.vercel.app/",
-      "count": 7
+      "count": 6
     },
     {
       "name": "Harsh Brijesh Dubey",
       "github": "Hxrshthetic",
       "portfolio": "https://www.github.com/Hxrshthetic",
-      "count": 7
-    },
-    {
-      "name": "Avi Jindal",
-      "github": "jindalavi97-sudo",
-      "portfolio": "",
-      "count": 6
-    },
-    {
-      "name": "Ritesh Ritu Raj",
-      "github": "riteshrituraj928-pixel",
-      "portfolio": "",
       "count": 6
     },
     {
@@ -50,16 +26,40 @@
       "count": 6
     },
     {
+      "name": "Nishchay Joshi",
+      "github": "nishchay-joshi",
+      "portfolio": "https://nishchay-joshi-portfolio.vercel.app",
+      "count": 5
+    },
+    {
+      "name": "Manoj Gurjar",
+      "github": "Manojgurjar99",
+      "portfolio": "",
+      "count": 5
+    },
+    {
       "name": "Lucky Kumari",
       "github": "lucky-carat",
       "portfolio": "",
-      "count": 5
+      "count": 4
+    },
+    {
+      "name": "Avi Jindal",
+      "github": "jindalavi97-sudo",
+      "portfolio": "",
+      "count": 4
     },
     {
       "name": "ABHIJEET MISHRA",
       "github": "amabhijeet",
       "portfolio": "",
-      "count": 5
+      "count": 4
+    },
+    {
+      "name": "Ritesh Ritu Raj",
+      "github": "riteshrituraj928-pixel",
+      "portfolio": "",
+      "count": 4
     },
     {
       "name": "Tanishq Mehta",
