@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T10:32:56.715Z",
+  "updatedAt": "2027-01-01T18:28:21.440Z",
   "leaderboard": [
     {
       "name": "TaHooR",
@@ -8,15 +8,21 @@
       "count": 11
     },
     {
-      "name": "Ansik Singh Tomar",
-      "github": "aanshik-dev",
-      "portfolio": "https://aanshik-dev.vercel.app/",
-      "count": 6
-    },
-    {
       "name": "Harsh Brijesh Dubey",
       "github": "Hxrshthetic",
       "portfolio": "https://www.github.com/Hxrshthetic",
+      "count": 7
+    },
+    {
+      "name": "Nishchay Joshi",
+      "github": "nishchay-joshi",
+      "portfolio": "https://nishchay-joshi-portfolio.vercel.app",
+      "count": 6
+    },
+    {
+      "name": "Ansik Singh Tomar",
+      "github": "aanshik-dev",
+      "portfolio": "https://aanshik-dev.vercel.app/",
       "count": 6
     },
     {
@@ -26,20 +32,14 @@
       "count": 6
     },
     {
-      "name": "Nishchay Joshi",
-      "github": "nishchay-joshi",
-      "portfolio": "https://nishchay-joshi-portfolio.vercel.app",
+      "name": "Ritesh Ritu Raj",
+      "github": "riteshrituraj928-pixel",
+      "portfolio": "",
       "count": 5
     },
     {
       "name": "Avi Jindal",
       "github": "jindalavi97-sudo",
-      "portfolio": "",
-      "count": 4
-    },
-    {
-      "name": "Ritesh Ritu Raj",
-      "github": "riteshrituraj928-pixel",
       "portfolio": "",
       "count": 4
     },
@@ -71,6 +71,12 @@
       "name": "Sayan Nandi",
       "github": "SayanNnd",
       "portfolio": "https://sayannnd.github.io/About-Me/",
+      "count": 1
+    },
+    {
+      "name": "Aarunya Kumar",
+      "github": "AarunyaKumar",
+      "portfolio": "",
       "count": 1
     },
     {
